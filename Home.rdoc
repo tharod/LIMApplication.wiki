@@ -1,0 +1,30 @@
+Welcome to the LIMApplication wiki!
+
+1) Display url's content
+ Get :index 
+ URL: http://localhost:3000/records
+
+response
+
+{
+    "url": "http://www.google.com",
+    "content": "",
+    "link": [
+      "http://www.google.co.in/imghp?hl=en&tab=wi",
+      "http://maps.google.co.in/maps?hl=en&tab=wl",
+      "https://play.google.com/?hl=en&tab=w8",
+      "http://www.youtube.com/?gl=IN&tab=w1",
+    ]
+  }
+
+
+2) Create url's content
+ Post :create
+ URL: HostName/records
+
+1: If record saved successfully then response will be =>  
+   {status: "success", status_code: 200}
+ 
+2: If request failed then response will be =>  
+   {status: "failed", message's content, status_code: 400}
+
